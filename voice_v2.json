@@ -1,0 +1,401 @@
+{
+ "title": "v2",
+ "voice": "en",
+ "chunks": [
+  {
+   "text": "In July twenty twenty-six, Apple walked into a California court and accused OpenAI of stealing.",
+   "emotion": "conversational",
+   "section": "s1"
+  },
+  {
+   "text": "Four months later, on the twenty-seventh of November, OpenAI walked into the same building and said: you did it first.",
+   "emotion": "urgent",
+   "section": "s1"
+  },
+  {
+   "text": "That is the whole story in two sentences, and it is also the strangest corporate fight of the decade.",
+   "emotion": "confessional",
+   "section": "s1"
+  },
+  {
+   "text": "Because these two companies are not rivals in the usual sense.",
+   "emotion": "conversational",
+   "section": "s1"
+  },
+  {
+   "text": "Apple ships a billion devices with ChatGPT bolted into Siri.",
+   "emotion": "urgent",
+   "section": "s1"
+  },
+  {
+   "text": "OpenAI needs that distribution. And the man in the middle , Sir Jony Ive, the designer who drew the iMac and the iPhone , now works for the other side.",
+   "emotion": "confessional",
+   "section": "s1"
+  },
+  {
+   "text": "So when people ask me who wins, I think the question is wrong.",
+   "emotion": "conversational",
+   "section": "s1"
+  },
+  {
+   "text": "The interesting question is what this lawsuit reveals about the thing both companies are actually afraid of: a device with no screen, no app store, and no reason for you to pick up your phone.",
+   "emotion": "urgent",
+   "section": "s1"
+  },
+  {
+   "text": "That is what a two-trillion-dollar company is willing to go to court over.",
+   "emotion": "confessional",
+   "section": "s1"
+  },
+  {
+   "text": "Let me put the pieces in order, because the sequence matters.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "Two years ago, the story was partnership. Apple announced that ChatGPT would sit inside Siri and inside the system-wide writing tools.",
+   "emotion": "serious",
+   "section": "s2"
+  },
+  {
+   "text": "For OpenAI it was the largest distribution deal in the company's life.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "For Apple it was an admission , the most valuable company on earth had failed, for a decade, to make a voice assistant people liked.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "Then, in twenty twenty-five, OpenAI bought io Products, Jony Ive's hardware startup, in a deal reported around six and a half billion dollars.",
+   "emotion": "serious",
+   "section": "s2"
+  },
+  {
+   "text": "Ive had left Apple in twenty nineteen; now he was building the next thing with Sam Altman.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "The pitch was deliberately vague: not a phone, not a wearable, something ambient.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "Every leak pointed the same way , a device you do not look at.",
+   "emotion": "serious",
+   "section": "s2"
+  },
+  {
+   "text": "That is the part Apple could not ignore. Apple's entire business is the moment you look at the screen.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "Every service, every ad, every app store commission depends on the hand reaching for the phone.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "A screenless assistant that answers in your ear does not compete with the iPhone; it removes the reason to unlock it.",
+   "emotion": "serious",
+   "section": "s2"
+  },
+  {
+   "text": "Six months later, in July twenty twenty-six, Apple sued. Not OpenAI's product , OpenAI's people.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "The complaint named two former Apple employees, including an engineer the press calls the hardware brain behind io, and alleged they carried confidential designs out of the building.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "Trade secret law is not about copying; it is about where the information lived.",
+   "emotion": "serious",
+   "section": "s2"
+  },
+  {
+   "text": "OpenAI's answer came on the twenty-seventh of November, and it is more aggressive than most people expected , twelve separate counterclaims in San Jose federal court, filed by OpenAI Group, io Products, and the same two men Apple had named.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "The claim, in plain terms: Apple took our designs through an engineer it rehired, and then leaned on the factories we share to slow us down.",
+   "emotion": "analytical",
+   "section": "s2"
+  },
+  {
+   "text": "Read that again, because it is the real story.",
+   "emotion": "serious",
+   "section": "s2"
+  },
+  {
+   "text": "Here is how hardware actually works, and why this fight is about suppliers rather than ideas.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "A device like the rumoured io product needs a handful of things almost nobody makes: a custom audio chip, a tiny camera module, a battery in an unusual shape, and a contract manufacturer willing to run a low-volume line.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "There are, globally, maybe a dozen companies that can do any one of those.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "Most of them already build for Apple, and Apple is not just a customer , Apple is the customer whose volume pays for the factory.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "Now look at the allegation OpenAI filed.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "It says Apple discouraged shared suppliers from working with OpenAI, and , in the detail that got picked up everywhere , pushed one supplier onto the night shift, the implication being that the quiet hours became Apple's hours.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "Apple's answer was three words: a transparent attempt to distract.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "You can believe whichever version you like. The mechanism is what matters: in hardware, you do not need to win the lawsuit to win the fight.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "You only need your competitor's production line to slip a quarter.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "A slipped quarter is a missed launch, a missed launch is a year of momentum, and a year is enough for the market to decide the category is not real.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "This is why I keep saying the lawsuit is not about a device.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "It is about the calendar. Let me give you the three clocks that are running at once.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "Clock one: the court. Trial is set for the nineteenth of July, twenty twenty-seven.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "That is roughly eight months away. Discovery before that is where the damage usually happens , internal emails, supplier contracts, design files, exactly the material neither company wants read aloud.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "Clock two: the product. Nobody outside has held the io device.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "Every month it slips, the story gets weaker, and the trade press starts asking whether the category exists at all.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "Clock three: the platform. Apple's deal with OpenAI runs on Apple's terms, and Apple is building its own models.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "Every month OpenAI spends in court is a month Apple spends making the partnership optional.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "Three clocks, and only one company can afford to lose all three.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "That asymmetry is the whole game. Now, the counterargument , and it is a fair one.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "Apple has lost trade secret cases before and survived. Its suppliers are not slaves; they take OpenAI's money if the money is good.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "And a lawsuit, for a company with a two-trillion-dollar balance sheet, is a normal cost of doing business.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "But notice what Apple is not doing. It is not suing over patent infringement, where the remedy is a licence fee.",
+   "emotion": "analytical",
+   "section": "s3"
+  },
+  {
+   "text": "It is suing over trade secrets, where the remedy is an injunction , a stop-work order.",
+   "emotion": "confident",
+   "section": "s3"
+  },
+  {
+   "text": "One of those costs money. The other costs time, and time is the only thing a new hardware company cannot buy.",
+   "emotion": "serious",
+   "section": "s3"
+  },
+  {
+   "text": "So what should you take from this, if you are not a lawyer and you do not own either stock?",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "First: the moat has moved. For twenty years the story of tech was that software eats the world, and the defensible asset was code and data.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "This case is the correction.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "The scarce thing in twenty twenty-six is not a model , there are a dozen good ones , and it is not a distribution channel, because everyone can rent one.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "The scarce thing is a factory line that will take your order, and a supplier relationship that survives a phone call from Cupertino.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "Second: if you build in this space, protect the boring part.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "Every founder I know documents the product and forgets the sourcing.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "The supplier list, the tooling drawings, the yield data, the second-source plan , that is the file a competitor would actually pay for, and it is usually sitting in a shared drive with no access log.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "Third: watch the rehire. The allegation that Apple took designs through an engineer it brought back is the most portable lesson in the entire filing.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "People move; their laptops move with them.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "If your ex-employee is now at a competitor, the question is not whether they remember your design , it is whether a copy of it is on a machine you no longer control.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "And fourth, the uncomfortable one: this is what the end of a platform cycle looks like.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "Apple did not sue because it is strong.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "It sued because the strongest position it has ever held , the screen in your hand , is being questioned by people who used to work for it.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "Companies defend the thing they are most afraid of losing, and they do it in the order of their fear.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "Where does it end? My honest read: a settlement before trial, sometime in the first half of twenty twenty-seven, with a supplier agreement nobody is allowed to describe.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "That is the pattern. Apple does not need a verdict; it needs the product delayed and the terms rewritten.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "OpenAI needs the case to disappear before it becomes a discovery exhibit in someone else's lawsuit.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "If it ships, it ships quietly , a small launch, a narrow feature, an accessory rather than a replacement.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "Because the moment it is positioned as the thing that replaces the phone, every supplier, every carrier, and every regulator in the world picks a side.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "Nobody with a six-billion-dollar bet wants that fight on day one.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "One last thing, and then I will stop. Look at the date on the counterclaim: the twenty-seventh of November, twenty twenty-six.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "Look at the trial date: the nineteenth of July, twenty twenty-seven.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "Between those two dates sits the entire future of the category , and not a single line of code will decide it.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "If you want the timeline as a file , every date, every filing, the supplier allegations, and what to watch in discovery , it is in the description.",
+   "emotion": "confident",
+   "section": "s4"
+  },
+  {
+   "text": "And if you have ever built hardware in Asia, tell me in the comments whether the night-shift story sounds familiar.",
+   "emotion": "conversational",
+   "section": "s4"
+  },
+  {
+   "text": "I suspect it does.",
+   "emotion": "confident",
+   "section": "s4"
+  }
+ ],
+ "meta": {
+  "chunks": 78,
+  "words": 1496,
+  "est_seconds": 637
+ }
+}
