@@ -1,0 +1,241 @@
+{
+ "title": "Google Just Killed Your Gmail Agent",
+ "voice": "en",
+ "video": "v1",
+ "chunks": [
+  {
+   "text": "Google's own framing is human-in-the-loop for consequential operations. In practice that means your beautiful unattended workflow becomes attended at exactly the moment it matters.",
+   "emotion": "conversational",
+   "section": "breakdown"
+  },
+  {
+   "text": "If you have the CLI installed, the migration is less scary than the announcement suggests:",
+   "emotion": "serious",
+   "section": "breakdown"
+  },
+  {
+   "text": "Three commands, and the identity is carried for you. The old Python client still works for a human-signed-in context; the difference is who the token belongs to.",
+   "emotion": "analytical",
+   "section": "breakdown"
+  },
+  {
+   "text": "The billing change is where the maths starts to bite.",
+   "emotion": "conversational",
+   "section": "breakdown"
+  },
+  {
+   "text": "Today a mailbox sync costs you nothing beyond quota. Under Scaled, calls above the free allowance are metered.",
+   "emotion": "serious",
+   "section": "breakdown"
+  },
+  {
+   "text": "An agent that polls every minute , 1,440 runs a day , is a very different customer from one that wakes on a webhook.",
+   "emotion": "analytical",
+   "section": "breakdown"
+  },
+  {
+   "text": "That single design choice, polling versus events, moves from an engineering preference to a line item.",
+   "emotion": "conversational",
+   "section": "breakdown"
+  },
+  {
+   "text": "Now the least glamorous slide, and the one that decides whether your migration is cheap or expensive: scope mapping.",
+   "emotion": "serious",
+   "section": "breakdown"
+  },
+  {
+   "text": "Old scopes map to old tools. gmail.readonly becomes a read tool.",
+   "emotion": "analytical",
+   "section": "breakdown"
+  },
+  {
+   "text": "gmail.modify becomes a write tool. drive.file becomes a file tool restricted to what your agent created.",
+   "emotion": "conversational",
+   "section": "breakdown"
+  },
+  {
+   "text": "But the mapping is not one-to-one, and the gaps are where projects die.",
+   "emotion": "serious",
+   "section": "breakdown"
+  },
+  {
+   "text": "An agent that used to read a shared drive full of other people's uploads will discover that the new tool asks for a folder grant it never had.",
+   "emotion": "analytical",
+   "section": "breakdown"
+  },
+  {
+   "text": "An agent that used to forward mail will discover that forwarding counts as a send, and sends are the operations that pause for confirmation.",
+   "emotion": "conversational",
+   "section": "breakdown"
+  },
+  {
+   "text": "So do not test with your own account and call it done.",
+   "emotion": "serious",
+   "section": "breakdown"
+  },
+  {
+   "text": "Test with a second account, a shared folder, and one message that must be forwarded.",
+   "emotion": "analytical",
+   "section": "breakdown"
+  },
+  {
+   "text": "Those three cases will surface eighty percent of the scope problems in an afternoon, instead of on the first of February.",
+   "emotion": "conversational",
+   "section": "breakdown"
+  },
+  {
+   "text": "And this is the sentence I want you to remember from this section: the cost of an agent is no longer the model, it is the rhythm.",
+   "emotion": "serious",
+   "section": "breakdown"
+  },
+  {
+   "text": "So who actually pays for this? If you are a freelancer who sold a \"Gmail automation\" to a small business, your deliverable has an expiry date.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "The right move is not to hide it. Tell the client now, in writing, that Google changed the rules, and quote the migration as a small paid job with a fixed date.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "Builders who warn early keep the client. Builders who go silent in February lose them, and the story writes itself in the client's group chat.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "If you run a startup with agents in production, the February date is a project, not a ticket.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "You need three things: inventory , every place a token is used; identity , an agent registration per workload; and rhythm , replace polling with events where the bill will hurt.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "Do the inventory this week. It is boring work and it is the only part that cannot be rushed in the last week of January.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "For the business owner reading this, the practical question is narrower.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "Ask your developer one question: does our automation go through Google's MCP or CLI, or does it hold a personal token?",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "If the answer is the second one, you have a deadline you did not know about.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "And there is a bigger pattern here, one that repeats every few years.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "Platforms do not kill automation. They formalise it, then charge for it.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "The people who win are not the ones who predicted the announcement; they are the ones who had already separated their business logic from the vendor's plumbing, so the migration was a configuration change instead of a rewrite.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "There is also the quiet third group: the agencies.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "If you maintain twenty client automations, this is not twenty migrations, it is one migration and twenty deployments , but only if you built a shared adapter.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "If each client's project has its own copied Gmail code, you have twenty separate Februarys.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "And one honest warning about the temptation everyone feels. The moment a platform starts metering, somebody always suggests hiding the agent , spoofing the client, reusing a human token, scraping the web interface.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "The audit trail is the point of the change, and the penalty is not a bill, it is a suspended workspace with your client's mail inside it.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "That separation is the actual skill. If your agent's brain is one file and the Gmail calls are one adapter, February costs you an afternoon.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "If the API calls are baked through forty functions, February costs you a quarter.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "So here is what I would do this week, in order.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "One: list every token your automations hold. Two: pick the single workflow that would hurt most if it stopped, and move that one to the MCP path first.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "Three: put a date on the calendar for the rest , not \"someday\", a date before the first of February.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "Google did not end AI agents on Workspace. It ended the era when they were invisible.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "Visibility costs money, and that is the whole story. One last piece of arithmetic, because numbers settle arguments better than opinions.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "If your agent polls a mailbox every minute, that is one thousand four hundred and forty calls a day, forty-three thousand a month, for one inbox.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "Move the same job to a webhook and it becomes the number of emails that actually arrived.",
+   "emotion": "conversational",
+   "section": "impact"
+  },
+  {
+   "text": "Same work, same result, a fraction of the meter. That is the whole migration in one sentence: stop asking, start listening.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "If you want the migration checklist as a file, the link is in the description.",
+   "emotion": "confident",
+   "section": "impact"
+  },
+  {
+   "text": "And if your stack is already on MCP, tell me in the comments what broke first , that is the part nobody writes about.",
+   "emotion": "conversational",
+   "section": "impact"
+  }
+ ],
+ "meta": {
+  "chunks": 46,
+  "words": 937
+ }
+}
