@@ -1,0 +1,21 @@
+{
+ "ref_audio_24k": "ref_8s_24k.wav",
+ "ref_audio_44k": "ref_clean_44k.wav",
+ "ref_text": "Today we will test browser use, an open source AI agent that claim it can navigate through any web page in browser. Honestly, most AI agent fail when web pages got any changes. Let's see what it can do.",
+ "language": "en",
+ "duration_s": 8.0,
+ "sample_rate_hz": 24000,
+ "channels": 1,
+ "peak_dbfs": -3.0,
+ "words": 39,
+ "words_per_minute": 144,
+ "preprocessing": [
+  "energy trim (speech 0.48-16.20s, 2.68s tail removed)",
+  "40 ms cosine fades both ends",
+  "mono",
+  "-3 dBFS peak normalise",
+  "resample 44.1k -> 24k"
+ ],
+ "notes": "use speed 0.95-1.0 at generation: the reference delivery is fast (~167 wpm)",
+ "note": "8 s slice per OmniVoice guidance (3-10 s reference); original 16 s clip was too long"
+}
