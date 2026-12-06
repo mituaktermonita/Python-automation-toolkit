@@ -27,13 +27,13 @@ const RIGHT: Ev[] = [
   { at: 2.0, kind: "pill", text: "Checking live Shopify inventory… 3 left" },
   { at: 3.2, kind: "ai", text: "Hi Maya! Yes — Large in Sand is available (3 left) at $136 + $12 next-day shipping. Want me to lock one in? Share your shipping address and payment method." },
   { at: 6.2, kind: "them", text: "742 Evergreen Ave, Brooklyn, NY 11201. Apple Pay works!" },
-  { at: 7.4, kind: "pill", text: "Verifying address · generating express checkout…" },
-  { at: 9.0, kind: "card", text: "Order #4417 Confirmed · $148.00", sub: "Apple Pay · arrives tomorrow before 6 PM" },
+  { at: 7.2, kind: "pill", text: "Verifying address & charging Apple Pay…" },
+  { at: 10.0, kind: "card", text: "Order #4417 confirmed · $148.00", sub: "Arrives tomorrow before 6 PM" },
 ];
 
 const FEED = [
-  { at: 13.0, name: "Sophia", ask: "“Can you gift wrap + add a handwritten note?”", do: "Gift box + note added · checkout", res: "Order #4418 Confirmed · $175.00", in: "4.1s" },
-  { at: 17.6, name: "Marcus", ask: "“Best price for 12 team hoodies to Chicago?”", do: "15% bulk tier applied · freight calculated", res: "Order #4419 Confirmed · $840.00", in: "3.6s" },
+  { at: 13.4, name: "Sophia", ask: "“Can you gift wrap + add a handwritten note?”", do: "Gift box + note added · checkout", res: "Order #4418 Confirmed · $175.00", in: "4.1s" },
+  { at: 18.2, name: "Marcus", ask: "“Best price for 12 team hoodies to Chicago?”", do: "15% bulk tier applied · freight calculated", res: "Order #4419 Confirmed · $840.00", in: "3.6s" },
 ];
 
 const useIn = (t: number, at: number, dur = 0.4) =>
@@ -48,7 +48,7 @@ const Pill: React.FC<{ ev: Ev; t: number }> = ({ ev, t }) => {
       background: "rgba(52,211,153,.12)", border: "1px solid rgba(52,211,153,.45)", borderRadius: 999,
       padding: "8px 16px", opacity: k * fade, transform: `translateY(${(1 - k) * 6}px)` }}>
       <span style={{ color: C.mint, fontSize: 20 }}>⚡</span>
-      <span style={{ color: "#9FF0D2", fontSize: 19, fontFamily: HEAD, letterSpacing: 0.2 }}>{ev.text}</span>
+      <span style={{ color: "#9FF0D2", fontSize: 22, fontFamily: HEAD, letterSpacing: 0.2 }}>{ev.text}</span>
     </div>
   );
 };
@@ -64,8 +64,8 @@ const Bubble: React.FC<{ ev: Ev; t: number; big?: boolean }> = ({ ev, t, big }) 
         border: `1px solid ${ai ? C.aiBorder : C.hair}`, borderRadius: 16,
         borderTopRightRadius: ai ? 4 : 16, borderTopLeftRadius: ai ? 16 : 4,
         padding: "14px 18px", marginBottom: 12 }}>
-        {ev.sub && <div style={{ color: C.meta, fontSize: 15, marginBottom: 6, fontFamily: HEAD }}>{ev.sub}</div>}
-        <div style={{ color: C.white, fontSize: big ? 24 : 22, lineHeight: 1.45, fontFamily: HEAD }}>{ev.text}</div>
+        {ev.sub && <div style={{ color: C.meta, fontSize: 17, marginBottom: 6, fontFamily: HEAD }}>{ev.sub}</div>}
+        <div style={{ color: C.white, fontSize: big ? 28 : 26, lineHeight: 1.45, fontFamily: HEAD }}>{ev.text}</div>
       </div>
     </div>
   );
@@ -77,8 +77,8 @@ const OrderCard: React.FC<{ ev: Ev; t: number }> = ({ ev, t }) => {
   return (
     <div style={{ marginTop: 4, background: "rgba(52,211,153,.10)", border: `1px solid ${C.mint}`,
       borderRadius: 14, padding: "14px 18px", opacity: k, transform: `translateY(${(1 - k) * 10}px)` }}>
-      <div style={{ color: C.mint, fontSize: 24, fontWeight: 800, fontFamily: MONO }}>✓ {ev.text}</div>
-      <div style={{ color: C.meta, fontSize: 18, marginTop: 6, fontFamily: HEAD }}>{ev.sub}</div>
+      <div style={{ color: C.mint, fontSize: 27, fontWeight: 800, fontFamily: MONO }}>✓ {ev.text}</div>
+      <div style={{ color: C.meta, fontSize: 21, marginTop: 6, fontFamily: HEAD }}>{ev.sub}</div>
     </div>
   );
 };
@@ -89,7 +89,7 @@ export const DualPane: React.FC = () => {
   const t = frame / fps;
   const enter = spring({ frame, fps, config: { damping: 24, stiffness: 110 } });
 
-  const revenue = interpolate(t, [9.2, 9.8, 14.9, 15.5, 19.5, 20.1], [0, 148, 148, 323, 323, 1163],
+  const revenue = interpolate(t, [10.2, 10.8, 14.9, 15.5, 20.0, 20.6], [0, 148, 148, 323, 323, 1163],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   const finale = interpolate(t, [26.6, 27.2], [0, 1], { extrapolateRight: "clamp" });
@@ -98,14 +98,24 @@ export const DualPane: React.FC = () => {
 
   const sfx: [number, string, number][] = [
     [0.6, "notify", 0.6], [0.9, "notify", 0.6], [2.0, "typing", 0.5], [3.2, "send", 0.7],
-    [6.2, "notify", 0.55], [7.4, "typing", 0.5], [9.0, "chime", 0.85], [13.0, "notify", 0.5],
-    [14.6, "chime", 0.8], [17.6, "notify", 0.5], [19.2, "chime", 0.85], [22.0, "notify", 0.5],
+    [6.2, "notify", 0.6], [7.2, "typing", 0.5], [10.0, "chime", 0.95], [13.4, "notify", 0.55],
+    [15.1, "chime", 0.95], [18.2, "notify", 0.55], [19.9, "chime", 1.0], [22.0, "notify", 0.5],
     [22.8, "thud", 0.7], [26.6, "whoosh", 0.55],
   ];
+  const DUCK = sfx.map(([at]) => at);
 
   return (
     <AbsoluteFill style={{ background: C.canvas, fontFamily: HEAD }}>
-      <Loop durationInFrames={30 * 30}><Audio src={staticFile("audio/music.mp3")} volume={0.10} /></Loop>
+      <Loop durationInFrames={30 * 30}>
+        <Audio src={staticFile("audio/music.mp3")} volume={(f) => {
+          const sec = f / fps;
+          const base = 0.115;                       // -24 dB-ish bed, locked flat
+          const near = DUCK.some((d) => Math.abs(sec - d) < 0.55);
+          const ducked = near ? 0.045 : base;       // auto-duck under every SFX
+          const fade = interpolate(sec, [29, 30], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          return ducked * fade;
+        }} />
+      </Loop>
       {sfx.map(([at, f, v], i) => (
         <Sequence key={i} from={Math.round(at * fps)} durationInFrames={20}>
           <Audio src={staticFile(`audio/${f}.wav`)} volume={v} />
@@ -126,10 +136,13 @@ export const DualPane: React.FC = () => {
 
       {/* LEFT — manual inbox */}
       <div style={{ position: "absolute", left: 80, top: 190, width: 760, height: 760, background: C.surface,
-        border: `1px solid ${C.hair}`, borderRadius: 22, padding: 26, opacity: enter }}>
+        border: `1px solid ${t > 22.6 ? `rgba(248,113,113,${0.25 + 0.35 * Math.abs(Math.sin(Math.min(t,26.6) * 4))})` : C.hair}`, borderRadius: 22, padding: 26, opacity: enter }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-          <div style={{ color: C.coral, fontSize: 19, letterSpacing: 3, fontWeight: 700 }}>MANUAL INBOX · NO AGENT</div>
-          <div style={{ color: C.meta, fontSize: 16, fontFamily: MONO }}>offline · {snooze.toFixed(0)}h delay</div>
+          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+            <div style={{ width: 11, height: 11, borderRadius: 6, background: "#5B6670" }} />
+            <div style={{ color: C.coral, fontSize: 19, letterSpacing: 3, fontWeight: 700 }}>MANUAL INBOX · NO AGENT</div>
+          </div>
+          <div style={{ color: C.meta, fontSize: 18, fontFamily: MONO }}>offline · {snooze.toFixed(0)}h delay</div>
         </div>
         <div style={{ height: 1, background: C.hair, margin: "16px 0 18px" }} />
         {LEFT.map((ev, i) =>
@@ -144,30 +157,34 @@ export const DualPane: React.FC = () => {
           <div style={{ position: "absolute", left: 26, right: 26, bottom: 24, background: C.coralBg,
             border: `1px solid rgba(248,113,113,.5)`, borderRadius: 12, padding: "14px 18px", opacity: lost,
             display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span style={{ color: C.coral, fontSize: 19, fontWeight: 700 }}>1 customer lost</span>
-            <span style={{ color: C.coral, fontSize: 22, fontFamily: MONO, fontWeight: 700 }}>−$148.00</span>
+            <span style={{ color: C.coral, fontSize: 22, fontWeight: 700 }}>1 customer lost</span>
+            <span style={{ color: C.coral, fontSize: 24, fontFamily: MONO, fontWeight: 700 }}>−$148.00</span>
           </div>
         )}
       </div>
 
       {/* RIGHT — AI agent */}
       <div style={{ position: "absolute", right: 80, top: 190, width: 980, height: 760, background: C.surface,
-        border: "1px solid rgba(52,211,153,.30)", borderRadius: 22, padding: 26, opacity: enter }}>
+        border: `1px solid rgba(52,211,153,${0.30 + 0.45 * Math.abs(Math.sin(Math.min(t,26.6) * 2.2)) * (t > 10 ? 1 : 0.2)})`, borderRadius: 22, padding: 26, opacity: enter, boxShadow: t > 10 ? `0 0 34px rgba(52,211,153,${0.10 + 0.08 * Math.abs(Math.sin(Math.min(t,26.6)*2.2))})` : "none" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-          <div style={{ color: C.mint, fontSize: 19, letterSpacing: 3, fontWeight: 700 }}>AI SALES AGENT</div>
+          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+            <div style={{ width: 11, height: 11, borderRadius: 6, background: C.mint,
+              boxShadow: `0 0 ${8 + 6 * Math.abs(Math.sin(Math.min(t, 26.6) * 3))}px ${C.mint}` }} />
+            <div style={{ color: C.mint, fontSize: 19, letterSpacing: 3, fontWeight: 700 }}>AI SALES AGENT · LIVE</div>
+          </div>
           <div style={{ display: "flex", gap: 26, alignItems: "baseline" }}>
-            <span style={{ color: C.meta, fontSize: 16, fontFamily: MONO }}>avg reply 3.8s</span>
+            <span style={{ color: C.meta, fontSize: 18, fontFamily: MONO }}>avg reply 3.8s</span>
             <span style={{ color: C.mint, fontSize: 30, fontFamily: MONO, fontWeight: 800 }}>
-              ${revenue.toFixed(2)}
+              ${revenue.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </span>
           </div>
         </div>
         <div style={{ height: 1, background: C.hair, margin: "16px 0 16px" }} />
 
         <div style={{ marginBottom: 4 }}>
-          <div style={{ color: C.meta, fontSize: 17 }}>Main thread · Maya</div>
+          <div style={{ color: C.meta, fontSize: 19 }}>Main thread · Maya</div>
         </div>
-        <div style={{ height: 356, overflow: "hidden" }}>
+        <div style={{ height: 400, overflow: "hidden" }}>
           {RIGHT.map((ev, i) =>
             ev.kind === "pill" ? <div key={i}><Pill ev={ev} t={t} /></div>
               : ev.kind === "card" ? <OrderCard key={i} ev={ev} t={t} />
@@ -177,23 +194,23 @@ export const DualPane: React.FC = () => {
 
         {/* live feed */}
         <div style={{ marginTop: 8 }}>
-          <div style={{ color: C.meta, fontSize: 16, letterSpacing: 2, marginBottom: 10 }}>LIVE CONCURRENT ORDERS</div>
+          <div style={{ color: C.meta, fontSize: 18, letterSpacing: 2, marginBottom: 10 }}>LIVE CONCURRENT ORDERS</div>
           {FEED.map((f, i) => {
             const k = useIn(t, f.at, 0.4);
-            const done = t >= f.at + 1.9;
+            const done = t >= f.at + 1.7;
             if (k <= 0) return null;
             return (
               <div key={i} style={{ background: "#0C1116", border: `1px solid ${done ? "rgba(52,211,153,.5)" : C.hair}`,
                 borderRadius: 14, padding: "14px 18px", marginBottom: 12, opacity: k,
                 transform: `translateY(${(1 - k) * 12}px)` }}>
                 <div style={{ display: "flex", justifyContent: "space-between" }}>
-                  <span style={{ color: C.white, fontSize: 19, fontWeight: 700 }}>{f.name}</span>
-                  <span style={{ color: C.meta, fontSize: 16, fontFamily: MONO }}>{done ? f.in : "typing…"}</span>
+                  <span style={{ color: C.white, fontSize: 22, fontWeight: 700 }}>{f.name}</span>
+                  <span style={{ color: C.meta, fontSize: 18, fontFamily: MONO }}>{done ? f.in : "typing…"}</span>
                 </div>
-                <div style={{ color: C.meta, fontSize: 18, marginTop: 4 }}>{f.ask}</div>
-                <div style={{ color: "#9FF0D2", fontSize: 17, marginTop: 6 }}>⚡ {f.do}</div>
+                <div style={{ color: C.meta, fontSize: 21, marginTop: 4 }}>{f.ask}</div>
+                <div style={{ color: "#9FF0D2", fontSize: 20, marginTop: 6 }}>⚡ {f.do}</div>
                 {done && (
-                  <div style={{ color: C.mint, fontSize: 20, fontFamily: MONO, fontWeight: 700, marginTop: 8 }}>
+                  <div style={{ color: C.mint, fontSize: 23, fontFamily: MONO, fontWeight: 700, marginTop: 8 }}>
                     ✓ {f.res}
                   </div>
                 )}
