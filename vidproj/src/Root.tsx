@@ -3,6 +3,7 @@ import { Evidence, EvidenceProps } from "./Evidence";
 import { CallUI } from "./CallUI";
 import { ChatDemo } from "./ChatDemo";
 import { DualPane } from "./DualPane";
+import { CallingAgent } from "./CallingAgent";
 
 const props: EvidenceProps = {
   shot: "evidence3.png",
@@ -23,6 +24,8 @@ export const RemotionRoot = () => (
     <Composition id="ChatDemo" component={ChatDemo} durationInFrames={480} fps={30}
       width={1920} height={1080} />
     <Composition id="DualPane" component={DualPane} durationInFrames={900} fps={30}
+      width={1920} height={1080} />
+    <Composition id="CallingAgent" component={CallingAgent} durationInFrames={900} fps={30}
       width={1920} height={1080} />
   </>
 );
