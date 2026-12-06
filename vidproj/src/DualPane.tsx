@@ -185,11 +185,13 @@ export const DualPane: React.FC = () => {
           <div style={{ color: C.meta, fontSize: 19 }}>Main thread · Maya</div>
         </div>
         <div style={{ height: 400, overflow: "hidden" }}>
+          <div style={{ transform: `translateY(-${interpolate(t, [6.0, 6.6, 9.8, 10.4], [0, 150, 150, 270], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: EZ })}px)`, transition: "none" }}>
           {RIGHT.map((ev, i) =>
             ev.kind === "pill" ? <div key={i}><Pill ev={ev} t={t} /></div>
               : ev.kind === "card" ? <OrderCard key={i} ev={ev} t={t} />
                 : <Bubble key={i} ev={ev} t={t} big />
           )}
+          </div>
         </div>
 
         {/* live feed */}
