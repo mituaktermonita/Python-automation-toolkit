@@ -1,0 +1,50 @@
+[
+ [
+  "caller",
+  "Hi, is this the shop that sells the linen shirts?"
+ ],
+ [
+  "agent",
+  "It is. Which colour were you looking at?"
+ ],
+ [
+  "caller",
+  "The sand one. Do you have it in medium?"
+ ],
+ [
+  "agent",
+  "Medium is in stock, and the sand is our best seller this month."
+ ],
+ [
+  "caller",
+  "Good. How long does delivery take to Dhanmondi?"
+ ],
+ [
+  "agent",
+  "Ordered before six, it reaches you the next day. Cash on delivery works."
+ ],
+ [
+  "caller",
+  "Perfect. Can I order two, one medium and one large?"
+ ],
+ [
+  "agent",
+  "Two pieces, one medium and one large, sand. That is three thousand seven hundred taka."
+ ],
+ [
+  "caller",
+  "Fine. Please send it to the same address as last time."
+ ],
+ [
+  "agent",
+  "I have your address on file. Order four four one seven is confirmed for tomorrow evening."
+ ],
+ [
+  "caller",
+  "Thank you. That was quick."
+ ],
+ [
+  "agent",
+  "Any time. I will message you the tracking link in the morning."
+ ]
+]
